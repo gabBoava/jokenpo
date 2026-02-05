@@ -5,6 +5,10 @@ print("Rock vs Scissor -> Rock Wins")
 print("Paper vs Scissor -> Scissor Wins")
 print()
 
+userWins = 0
+compWins = 0
+draws = 0
+
 while True:
     try:
         print("1 for Rock / 2 for Paper / 3 for Scissors")
@@ -36,14 +40,27 @@ while True:
         
         if user == computer:
             print("It's a DRAW!")
+            draws += 1
             
         elif (user == 1 and computer == 2) or (user == 2 and computer == 3) or (user == 3 and computer == 1):
             print("I won. Better luck next time.")
+            compWins += 1
         
         elif (user == 1 and computer == 3) or (user == 2 and computer == 1) or (user == 3 and computer == 2):
             print("YOU WIN! Congrats!")
+            userWins += 1
+            
+        print(f"\n--- SCORE ---")
+        print(f"You: {userWins} | Computer: {compWins} | Draws: {draws}")
+        print("-------------\n")
+            
+        print("Play again? Y or N")
+        again = input()
+        
+        if again.lower() != "y":
+            print("Thanks for playing!")
+            break
             
     except ValueError:
         print("Please insert 1, 2 or 3.")
         
-    break
