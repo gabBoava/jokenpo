@@ -77,5 +77,3 @@ int main() {
 
     return 0;
 }
-
-// https://www.codeconvert.ai/python-to-c++-converter?id=a556fea1-9a68-4d84-8ec0-cd9b8b5a75ca
